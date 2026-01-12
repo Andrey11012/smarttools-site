@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SmartTools — лучшие онлайн-сервисы и ИИ</title>
+  <meta name="description" content="Подборки лучших онлайн-сервисов и ИИ-инструментов для работы, денег и учёбы." />
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; background:#0f172a; color:#e5e7eb; }
+    header { padding:40px 20px; text-align:center; background:#020617; }
+    h1 { font-size:2.2rem; margin-bottom:10px; }
+    p { color:#cbd5f5; }
+    .container { max-width:1000px; margin:auto; padding:20px; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:20px; }
+    .card { background:#020617; border-radius:16px; padding:20px; box-shadow:0 0 0 1px #1e293b; }
+    .card h3 { margin-top:0; }
+    a.button { display:inline-block; margin-top:10px; padding:10px 14px; background:#6366f1; color:white; text-decoration:none; border-radius:8px; }
+    footer { text-align:center; padding:20px; font-size:14px; color:#94a3b8; }
+    article { background:#1e293b; border-radius:12px; padding:20px; margin-bottom:20px; }
+    article h2 { margin-top:0; }
+    .affiliate { display:block; margin:10px 0; padding:10px; background:#6366f1; color:white; text-decoration:none; border-radius:8px; text-align:center; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>SmartTools</h1>
+    <p>Лучшие онлайн-сервисы и ИИ-инструменты для работы, денег и жизни</p>
+  </header>
+
+  <main class="container">
+    <h2>Популярные подборки</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>?? Лучшие ИИ-сервисы</h3>
+        <p>Инструменты для текста, изображений и автоматизации.</p>
+        <a class="button" href="#">Смотреть</a>
+      </div>
+      <div class="card">
+        <h3>?? Сервисы для заработка</h3>
+        <p>Платформы для фриланса, бизнеса и дохода онлайн.</p>
+        <a class="button" href="#">Смотреть</a>
+      </div>
+      <div class="card">
+        <h3>?? Учёба и саморазвитие</h3>
+        <p>Онлайн-курсы, ИИ-помощники и полезные ресурсы.</p>
+        <a class="button" href="#">Смотреть</a>
+      </div>
+    </div>
+
+    <section>
+      <h2>Рекомендуем</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>ТОП-10 ИИ-сервисов для заработка</h3>
+          <p>Инструменты, которые помогают зарабатывать онлайн уже сегодня.</p>
+          <a class="button" href="#">Читать</a>
+        </div>
+        <div class="card">
+          <h3>Лучшие альтернативы ChatGPT</h3>
+          <p>Подборка ИИ для текста, кода, бизнеса и учёбы.</p>
+          <a class="button" href="#">Читать</a>
+        </div>
+        <div class="card">
+          <h3>Онлайн-сервисы для удалённой работы</h3>
+          <p>Платформы и инструменты для фриланса и дохода.</p>
+          <a class="button" href="#">Читать</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Статья 1 -->
+    <article>
+      <h2>ТОП-10 ИИ-сервисов для заработка в 2026 году</h2>
+      <p>Зарабатывать с помощью ИИ можно без программирования и вложений. Ниже — лучшие сервисы с партнёрками.</p>
+      <a class="affiliate" href="#">Попробовать ChatGPT</a>
+      <a class="affiliate" href="#">Перейти к Jasper AI</a>
+      <a class="affiliate" href="#">Использовать Copy.ai</a>
+      <a class="affiliate" href="#">Создавать изображения в Midjourney</a>
+      <a class="affiliate" href="#">Попробовать Leonardo AI</a>
+      <a class="affiliate" href="#">Перейти в Notion AI</a>
+      <a class="affiliate" href="#">Создать видео в Pictory</a>
+      <a class="affiliate" href="#">Попробовать Descript</a>
+      <a class="affiliate" href="#">Использовать Writesonic</a>
+      <a class="affiliate" href="#">Перейти к Frase.io</a>
+    </article>
+
+    <!-- Статья 2 -->
+    <article>
+      <h2>Как зарабатывать с ChatGPT без вложений</h2>
+      <p>ChatGPT — один из самых мощных инструментов для заработка онлайн. Даже без навыков программирования и вложений можно получать доход с текстов, контента и автоматизации.</p>
+      <a class="affiliate" href="#">Попробовать ChatGPT</a>
+      <a class="affiliate" href="#">Использовать Jasper AI для контента</a>
+      <a class="affiliate" href="#">Сервис для видео: Pictory</a>
+    </article>
+
+    <!-- Статья 3 -->
+    <article>
+      <h2>Лучшие ИИ для фриланса и удалённой работы</h2>
+      <p>Фрилансерам нужен каждый инструмент, который экономит время и увеличивает доход. ИИ-сервисы позволяют писать тексты, создавать изображения, монтировать видео и автоматизировать работу.</p>
+      <a class="affiliate" href="#">Перейти к Jasper AI</a>
+      <a class="affiliate" href="#">Использовать Writesonic</a>
+      <a class="affiliate" href="#">Создавать изображения в Midjourney</a>
+      <a class="affiliate" href="#">Попробовать Descript</a>
+    </article>
+
+  </main>
+
+  <footer>
+    © 2026 SmartTools · Подборки полезных сервисов
+  </footer>
+</body>
+</html>
